@@ -1,0 +1,38 @@
+{
+  "em": 0.5142857142857142,
+  "f1": 0.7800183943041087,
+  "n": 35,
+  "per_pattern": {
+    "cause-diagnosis-distractor": {
+      "em": 0.6666666666666666,
+      "f1": 0.8686868686868686,
+      "n": 6
+    },
+    "cooccurring-treatment-distractor": {
+      "em": 0.375,
+      "f1": 0.8670634920634921,
+      "n": 8
+    },
+    "definition-distractor": {
+      "em": 1.0,
+      "f1": 1.0,
+      "n": 5
+    },
+    "everyday-concern-distractor": {
+      "em": 0.16666666666666666,
+      "f1": 0.4129019129019129,
+      "n": 6
+    },
+    "stress-anxiety-distractor": {
+      "em": 0.6666666666666666,
+      "f1": 0.8518518518518517,
+      "n": 3
+    },
+    "symptom-distractor": {
+      "em": 0.42857142857142855,
+      "f1": 0.7312925170068026,
+      "n": 7
+    }
+  },
+  "model": "distilbert-base-cased-distilled-squad"
+}
